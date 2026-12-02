@@ -19,21 +19,21 @@
 
 ## 目录 · Table of Contents
 
-| # | 中文 | English |
-|---|------|---------|
-| 0 | [扉页、序言与阅读说明](chapters/00-preface.md) | [Title Page, Preface, and How to Read This Book](chapters/00-preface.md) |
-| 1 | ["减重"到底指什么](chapters/01-what-weight-loss-means.md) | [What "Losing Weight" Actually Means](chapters/01-what-weight-loss-means.md) |
-| 2 | [为什么重要：减重的价值](chapters/02-why-it-matters.md) | [Why It Matters: The Value of Weight Loss](chapters/02-why-it-matters.md) |
-| 3 | [体重是如何被调节的](chapters/03-how-weight-is-regulated.md) | [How Body Weight Is Regulated](chapters/03-how-weight-is-regulated.md) |
-| 4 | [饮食方法](chapters/04-diet.md) | [Dietary Methods](chapters/04-diet.md) |
-| 5 | [身体活动与运动](chapters/05-physical-activity.md) | [Physical Activity and Exercise](chapters/05-physical-activity.md) |
-| 6 | [睡眠、压力、饮酒与行为方法](chapters/06-sleep-stress-behavior.md) | [Sleep, Stress, Alcohol, and Behavioral Methods](chapters/06-sleep-stress-behavior.md) |
-| 7 | [药物与手术（概览）](chapters/07-medications-and-surgery.md) | [Medications and Surgery (An Overview)](chapters/07-medications-and-surgery.md) |
-| 8 | [写给程序员与久坐办公者](chapters/08-programmers-and-desk-workers.md) | [For Programmers and Desk Workers](chapters/08-programmers-and-desk-workers.md) |
-| 9 | [维持、反弹与长期视角](chapters/09-maintenance-and-regain.md) | [Maintenance, Regain, and the Long View](chapters/09-maintenance-and-regain.md) |
-| 10 | [文献综述](chapters/10-literature-review.md) | [Literature Review](chapters/10-literature-review.md) |
-| 11 | [实践综合：一个谨慎的框架](chapters/11-practical-framework.md) | [Practical Synthesis: A Cautious Framework](chapters/11-practical-framework.md) |
-| 12 | [参考文献](chapters/12-bibliography.md) | [Bibliography](chapters/12-bibliography.md) |
+| # | 插图 · Illustration | 中文 | English |
+|---|:---:|------|---------|
+| 0 | <img src="images/ch00-preface.jpg" width="200" alt="Chapter 0"> | [扉页、序言与阅读说明](chapters/00-preface.md) | [Title Page, Preface, and How to Read This Book](chapters/00-preface.md) |
+| 1 | <img src="images/ch01-what-weight-loss-means.jpg" width="200" alt="Chapter 1"> | ["减重"到底指什么](chapters/01-what-weight-loss-means.md) | [What "Losing Weight" Actually Means](chapters/01-what-weight-loss-means.md) |
+| 2 | <img src="images/ch02-why-it-matters.jpg" width="200" alt="Chapter 2"> | [为什么重要：减重的价值](chapters/02-why-it-matters.md) | [Why It Matters: The Value of Weight Loss](chapters/02-why-it-matters.md) |
+| 3 | <img src="images/ch03-how-weight-is-regulated.jpg" width="200" alt="Chapter 3"> | [体重是如何被调节的](chapters/03-how-weight-is-regulated.md) | [How Body Weight Is Regulated](chapters/03-how-weight-is-regulated.md) |
+| 4 | <img src="images/ch04-diet.jpg" width="200" alt="Chapter 4"> | [饮食方法](chapters/04-diet.md) | [Dietary Methods](chapters/04-diet.md) |
+| 5 | <img src="images/ch05-physical-activity.jpg" width="200" alt="Chapter 5"> | [身体活动与运动](chapters/05-physical-activity.md) | [Physical Activity and Exercise](chapters/05-physical-activity.md) |
+| 6 | <img src="images/ch06-sleep-stress-behavior.jpg" width="200" alt="Chapter 6"> | [睡眠、压力、饮酒与行为方法](chapters/06-sleep-stress-behavior.md) | [Sleep, Stress, Alcohol, and Behavioral Methods](chapters/06-sleep-stress-behavior.md) |
+| 7 | <img src="images/ch07-medications-and-surgery.jpg" width="200" alt="Chapter 7"> | [药物与手术（概览）](chapters/07-medications-and-surgery.md) | [Medications and Surgery (An Overview)](chapters/07-medications-and-surgery.md) |
+| 8 | <img src="images/ch08-programmers-and-desk-workers.jpg" width="200" alt="Chapter 8"> | [写给程序员与久坐办公者](chapters/08-programmers-and-desk-workers.md) | [For Programmers and Desk Workers](chapters/08-programmers-and-desk-workers.md) |
+| 9 | <img src="images/ch09-maintenance-and-regain.jpg" width="200" alt="Chapter 9"> | [维持、反弹与长期视角](chapters/09-maintenance-and-regain.md) | [Maintenance, Regain, and the Long View](chapters/09-maintenance-and-regain.md) |
+| 10 | <img src="images/ch10-literature-review.jpg" width="200" alt="Chapter 10"> | [文献综述](chapters/10-literature-review.md) | [Literature Review](chapters/10-literature-review.md) |
+| 11 | <img src="images/ch11-practical-framework.jpg" width="200" alt="Chapter 11"> | [实践综合：一个谨慎的框架](chapters/11-practical-framework.md) | [Practical Synthesis: A Cautious Framework](chapters/11-practical-framework.md) |
+| 12 | <img src="images/ch12-bibliography.jpg" width="200" alt="Chapter 12"> | [参考文献](chapters/12-bibliography.md) | [Bibliography](chapters/12-bibliography.md) |
 
 📖 **全文合集 · Full book in one file:** [book.md](book.md)
 
